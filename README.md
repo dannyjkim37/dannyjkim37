@@ -2,7 +2,7 @@
 Hi there, I'm Danny.
 
 Tools
-- Languages: Python, SQL, R, 
+- Languages: Python, SQL 
 - Database: Jupyter Notebook, BigQuery, PositCloud, R Studio
 - Visualization: PowerBI, Tableau
 
