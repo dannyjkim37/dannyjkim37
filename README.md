@@ -2,9 +2,9 @@
 Hi there, I'm Danny.
 
 Tools
-- Languages: Python, SQL 
-- Database: Jupyter Notebook, BigQuery, PositCloud, R Studio
-- Visualization: PowerBI, Tableau
+- Languages: SQL, Python
+- Database: BigQuery, MySQL, PostgreSQL, Jupyter Notebook
+- Visualization: Tableau, Power BI
 
 Projects
 - 1
