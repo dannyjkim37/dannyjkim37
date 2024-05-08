@@ -1,5 +1,4 @@
 ### Danny's GitHub
-Hi there, I'm Danny.
 
 Tools
 - Languages: SQL, Python
