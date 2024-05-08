@@ -6,5 +6,5 @@ Tools
 - Visualization: Tableau, Power BI
 
 Projects
-- [Tableau Project](https://public.tableau.com/app/profile/danny.kim1696/viz/KingCountyHouseSales_17111816472460/KingCountyHouseSales)
+- Tableau [Project](https://public.tableau.com/app/profile/danny.kim1696/viz/KingCountyHouseSales_17111816472460/KingCountyHouseSales)
 - 2
